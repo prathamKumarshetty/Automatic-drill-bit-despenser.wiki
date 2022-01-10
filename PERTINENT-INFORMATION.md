@@ -26,17 +26,17 @@ As I have seen in internet these drill bit dispenser  expensive , so in cheep pr
 #4 solution no 2 =
  [ click on this to watch a video, we can use the same mechanism for drill bit instead of candy reference 6](https://youtu.be/Z5GADxTa1sA)
      
- procedure to build the important part of drill bit dispenser : 
+ Procedure to build the important part of drill bit dispenser : 
    in this important part we will store drill bits, when we press button the drill bit will come down. 
-    procedure=**
-    we can use a cardboard plate with hole for base of the machine.
+    procedure=
+    we can use a cardboard plate with hole on base of the machine.
  ![we will make cylindrical box like this reference 7 ](https://i.ytimg.com/vi/N7m24m5hHHI/mqdefault.jpg)
                   
-                  1. we will make cylindrical box like this and we will attach the plate with hole at the base.
-                  2. the inside of the cardboard box will contain partition in which single drill bit are present in each partition .
-                  3. the base of the box will be fixed with servo motors.
-                  4. we will instruct the servo motors to rotate by some degrees, therefore the drill bit will come out from the hole one the base , like 
-                     the candy dispenser machine  
+         1. We will make cylindrical box like this and we will attach the plate with hole at the base.
+         2. The inside of the cardboard box will contain partition in which single drill bit are present in each partition .
+         3. The base of the box will be fixed with servo motors.
+         4. We will instruct the servo motors to rotate by some degrees, therefore the drill bit will come out from the hole on the base , like 
+            the candy dispenser machine  
 
 
 
